@@ -14,6 +14,7 @@ Startseite mit Links zu allen meinen GitHub-Pages-Projekten:
 | WiSo-Werk: Baustoff-Tycoon | https://quvisan.github.io/wisosim/ |
 | PneuSim | https://quvisan.github.io/pneusim/ |
 | Normgerecht | https://quvisan.github.io/lernentk/ |
+| Labor-Meister | https://quvisan.github.io/labor--meister/ |
 
 ## So funktioniert die Seite
 
