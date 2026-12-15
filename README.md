@@ -12,8 +12,10 @@ Startseite mit Links zu allen meinen GitHub-Pages-Projekten:
 | TBSim – Prüfungssimulator | https://quvisan.github.io/TBSim/pruefung.html |
 | Transportbeton-Strategiespiel | https://quvisan.github.io/tbwerksim/ |
 | WiSo-Werk: Baustoff-Tycoon | https://quvisan.github.io/wisosim/ |
+| WiSo-Werk – Prüfungssimulator | https://quvisan.github.io/wisosim/pruefung.html |
 | PneuSim | https://quvisan.github.io/pneusim/ |
 | Normgerecht | https://quvisan.github.io/lernentk/ |
+| Normgerecht – Prüfungssimulator | https://quvisan.github.io/lernentk/pruefung.html |
 
 ## So funktioniert die Seite
 
