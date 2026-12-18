@@ -17,6 +17,7 @@ Startseite mit Links zu allen meinen GitHub-Pages-Projekten:
 | Normgerecht | https://quvisan.github.io/lernentk/ |
 | Normgerecht – Prüfungssimulator | https://quvisan.github.io/lernentk/pruefung.html |
 | Dispo-Meister | https://quvisan.github.io/dispo-meister/ |
+| Dispo-Meister – Prüfungssimulator | https://quvisan.github.io/dispo-meister/pruefung.html |
 
 ## So funktioniert die Seite
 
